@@ -1,2 +1,3 @@
 # Portfolio-Main
 Personal Portfolio for Michael Sly
+This is my personal portfolio. It was created in MI349 - Web Design and Development. I worked on this for the entirity of the semester and learned many valubale lessons related to Java Script, HTML, and website design as a whole. Throughout my life I have had trouble with code but did not want to be the reason I stop trying top focus in UI/UX design. This project has made me have the most amount of confidence in coding since I began college. 

@@ -7,7 +7,21 @@ I have done a wide range of projects throughout my college career. This includes
 Projects 
 
 Affinity Diagram Project 
+My work
 
 User Research Project on picking classes at MSU
+My work
 
 Personal Portfolio Website
+My work
+
+Work Experience
+
+Jackson
+Found best on Facebook
+
+Great Oaks
+Picture Used: https://eaglesforchildren.org/clubs/great-oaks-country-club
+
+Cold Stone 
+Picture used: https://bayterrace.com/business/cold-stone-creamery/
